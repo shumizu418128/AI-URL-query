@@ -12,6 +12,7 @@ const SERVICES = [
     param: 'q',
     presetParams: { udm: '50' },
   },
+  { id: 'felo', label: 'Felo AI', base: 'https://felo.ai/ja/search', param: 'q' },
   { id: 'custom', label: 'Custom' },
 ]
 
